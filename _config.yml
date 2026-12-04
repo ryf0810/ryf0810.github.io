@@ -23,10 +23,10 @@ repository               : "ryf0810/ryf0810.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "profile.png"
+  avatar           : "profile.jpg"
   name             : "Yifan Ren"
   pronouns         : # example: "she/her"  
-  bio              : "PhD student in Biomedical Data Science"
+  bio              : "PhD student in Biomedical Data Science (Quit). Thanks for all the kind and warm support from my supervisior!"
   location         : "Madison, WI"
   employer         : "University of Wisconsin - Madison"
   uri              : # URL
